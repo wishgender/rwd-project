@@ -42,6 +42,25 @@
 
     --mountain-purple-tint-0: #EDEBEF;
     --mountain-purple-tint-1: #DBD7DF;
+    --mountain-purple-tint-2: #C9C4CF;
+    --mountain-purple-tint-3: #B8B1BF;
+    --mountain-purple-tint-4: #A79FB0;
+    --mountain-purple-tint-5: #968CA1;
+    --mountain-purple-tint-6: #857B92;
+    --mountain-purple-tint-7: #756983;
+    --mountain-purple-tint-8: #655875;
+    --mountain-purple-tint-9: #554867;
+
+    --mountain-purple-shade-0: #403351;
+    --mountain-purple-shade-1: #3A2F49;
+    --mountain-purple-shade-2: #342A41;
+    --mountain-purple-shade-3: #2E2639;
+    --mountain-purple-shade-4: #282132;
+    --mountain-purple-shade-5: #231D2A;
+    --mountain-purple-shade-6: #1D1923;
+    --mountain-purple-shade-7: #18141C;
+    --mountain-purple-shade-8: #120F15;
+    --mountain-purple-shade-9: #0A080C;
 
     --bs-primary: var(--pale-yellow-hex);
     --bs-primary-rgb: var(--pale-yellow-rgb);
@@ -58,10 +77,15 @@
     --bs-border-color: var(--gaffer-green-tint-3);
 }
 
+body {
+    background-color: var(--mountain-purple-tint-0);
+}
+
 main {
     max-width: 1000px;
     margin: 20px;
     text-align: center;
+    color: var(--mountain-purple-hex);
 }
 
 p {
@@ -83,6 +107,7 @@ h5 {
 
 nav {
     background-color: var(--bs-tertiary-bg);
+    border-bottom: 1px solid var(--gaffer-green-shade-3);
 }
 
 nav a[aria-current="page"] {
@@ -115,7 +140,7 @@ a.hilltop-btn {
     padding-left: 0.75rem !important;
     padding-right: 0.75rem !important;
     /* background-color: var(--bs-secondary); */
-    background-color: #463859;
+    background-color: var(--mountain-purple-hex);
     border-radius: 5px;
     transition: background-color linear 0.3s;
     transition: color linear 0.3s;
@@ -129,10 +154,16 @@ button.btn.btn-primary {
     color: white;
     padding: 0.25rem;
     /* background-color: var(--bs-secondary); */
-    background-color: #463859;
+    background-color: var(--mountain-purple-hex);
+    border-color: var(--mountain-purple-shade-3);
     border-radius: 5px;
     transition: background-color linear 0.3s;
     transition: color linear 0.3s;
+}
+
+button.btn.btn-primary:active {
+    background-color: var(--mountain-purple-tint-8);
+    border-color: var(--mountain-purple-shade-3);
 }
 
 #navbarNav a.hilltop-btn {
@@ -159,32 +190,54 @@ a.hilltop-btn:hover {
     height: 200px;
 }
 
+h1 {
+    color: var(--mountain-purple-hex);
+}
+
 h2 {
-    color: var(--gaffer-green-tint-9);
+    color: var(--mountain-purple-tint-9);
 }
 
 h3 {
-    color: var(--gaffer-green-tint-8);
+    color: var(--mountain-purple-tint-8);
+}
+
+h4 {
+    color: var(--mountain-purple-tint-7);
 }
 
 section#whatWeDo a.hilltop-btn {}
 
 h3.card-title {
     font-size: 16pt;
+    padding-top: 5px;
+    color: var(--mountain-purple-shade-0);
+}
+
+div.card-header {
+    background-color: var(--mountain-purple-tint-2);
+}
+
+
+div.card {
+    background-color: var(--mountain-purple-tint-1);
+    border-color: var(--mountain-purple-tint-6);
 }
 
 div.card-body p {
+    color: var(--mountain-purple-tint-9);
     font-size: 11pt;
 }
 
 /* About page content */
 
 section#team div.teamList {
-    text-align: left;
+    text-align: center;
     list-style: none;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 
@@ -198,7 +251,38 @@ section#team figure img {
     max-height: 200px;
 }
 
+.directorList,
+.directorCategory {
+    display: block;
+    text-align: center;
+}
+
+.directorCategory {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 5px 0px 5px 0px;
+}
+
+.directorCategory h5 {
+    grid-column: 1 / span 2;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 5px;
+    padding: 5px 0px 5px 0px;
+    border-bottom: 1px solid var(--mountain-purple-shade-2);
+}
+
+.directorCategory#newsCat :last-child,
+.directorCategory#entCat :last-child {
+    grid-column: 1 / span 2;
+}
+
+.directorCategory div.teamMember {
+    padding: 5px;
+}
+
 span.showName {
+    display: block;
     font-weight: bold;
 }
 
@@ -206,13 +290,13 @@ span.showName {
 
 section#forStudents {
     padding-bottom: 1.0rem;
-    border-bottom: 1px solid var(--gaffer-green-hex);
+    border-bottom: 1px solid var(--mountain-purple-hex);
     margin-bottom: 1.0rem;
 }
 
 form {
-    background-color: var(--gaffer-green-tint-1);
-    border: solid 1px var(--gaffer-green-shade-7);
+    background-color: var(--mountain-purple-tint-1);
+    border: solid 1px var(--mountain-purple-shade-7);
     border-radius: 10px;
     padding: 10px;
 
@@ -238,10 +322,29 @@ div.buttonWrapper button.btn.btn-primary {
     padding: 5px;
 }
 
+.form-control,
+.form-select {
+    color: var(--mountain-purple-shade-0);
+    background-color: var(--mountain-purple-tint-4);
+    border-color: var(--mountain-purple-tint-7);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--mountain-purple-tint-3);
+    border-color: var(--mountain-purple-tint-6);
+}
+
+.form-control::placeholder,
+.form-select::placeholder,
+.form-control:-moz-focusring {
+    color: var(--mountain-purple-tint-9);
+}
 
 /* footer styles */
 
 footer {
+    border-top: solid 1px var(--gaffer-green-shade-3);
     background-color: var(--gaffer-green-hex);
     color: var(--gaffer-green-tint-0);
 }
@@ -284,6 +387,23 @@ footer a:hover {
 
     form {
         grid-template-columns: 15% 85%;
+    }
+
+    .directorList {
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+    }
+
+    .directorCategory {
+        width: 33%;
+        display: flex;
+        flex-direction: column;
+        /* align-items: center; */
+    }
+
+    .directorCategory h5 {
+        width: min-content;
     }
 }
 
@@ -330,6 +450,8 @@ footer a:hover {
         margin-left: 15%;
         margin-right: 15%;
     }
+
+
 }
 
 @media screen and (min-width: 1200px) {
