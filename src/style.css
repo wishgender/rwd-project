@@ -192,18 +192,26 @@ a.hilltop-btn:hover {
 
 h1 {
     color: var(--mountain-purple-hex);
+    margin-bottom: 20px;
 }
 
 h2 {
     color: var(--mountain-purple-tint-9);
+    margin-bottom: 15px;
 }
 
 h3 {
-    color: var(--mountain-purple-tint-8);
+    color: var(--mountain-purple-tint-9);
+    margin-bottom: 15px;
 }
 
 h4 {
-    color: var(--mountain-purple-tint-7);
+    color: var(--mountain-purple-tint-9);
+    margin-bottom: 10px;
+}
+
+h5 {
+    color: var(--mountain-purple-tint-8);
 }
 
 section#whatWeDo a.hilltop-btn {}
@@ -231,6 +239,10 @@ div.card-body p {
 
 /* About page content */
 
+section#team {
+    margin-bottom: 1.0rem;
+}
+
 section#team div.teamList {
     text-align: center;
     list-style: none;
@@ -238,17 +250,25 @@ section#team div.teamList {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
+    gap: 15px;
 }
-
 
 section#team div.teamMember {
     display: inline-block;
     text-align: center;
+    font-weight: bold;
 }
 
 section#team figure img {
     max-width: 200px;
     max-height: 200px;
+}
+
+span.position {
+    display: block;
+    font-size: 10pt;
+    color: var(--mountain-purple-tint-8);
+    font-weight: normal;
 }
 
 .directorList,
@@ -279,11 +299,13 @@ section#team figure img {
 
 .directorCategory div.teamMember {
     padding: 5px;
+    color: var(--mountain-purple-tint-7);
 }
 
 span.showName {
     display: block;
     font-weight: bold;
+    color: var(--mountain-purple-tint-9);
 }
 
 /* Contact page content */
@@ -349,8 +371,13 @@ footer {
     color: var(--gaffer-green-tint-0);
 }
 
+footer h5 {
+    color: var(--gaffer-green-tint-0);
+}
+
 footer img {
     object-fit: contain;
+    height: 50%;
 }
 
 footer a {
@@ -381,8 +408,7 @@ footer a:hover {
     }
 
     main {
-        margin-left: 10%;
-        margin-right: 10%;
+        margin: auto;
     }
 
     form {
@@ -404,6 +430,10 @@ footer a:hover {
 
     .directorCategory h5 {
         width: min-content;
+    }
+
+    footer img {
+        width: 60%;
     }
 }
 
@@ -447,10 +477,9 @@ footer a:hover {
     }
 
     main {
-        margin-left: 15%;
-        margin-right: 15%;
+        /* margin-left: 15%; */
+        /* margin-right: 15%; */
     }
-
 
 }
 
