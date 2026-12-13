@@ -51,10 +51,10 @@
         <main>
             <h1>Get in touch with us!</h1>
 
-            <section id="forStudents">
+            <section id="forStudents" class="pb-4">
                 <h2>For students:</h2>
                 <h3>Interested in joining Hilltop Productions?<br />Fill out our interest form:</h3>
-                <form action="" method="post" id="studentInterestForm" class="">
+                <form action="" method="post" id="studentInterestForm" class="ms-md-5 me-md-5">
 
                     <label for="name" class="form-text">Name:</label>
                     <input type="text" class="form-control" name="name" id="student-name"
@@ -76,14 +76,21 @@
                 </form>
             </section>
 
-            <section id="forBusinesses">
+            <hr>
+
+            <section id="forBusinesses" class="pt-3 pb-5">
                 <h2>For businesses/organizations:</h2>
                 <h3>Want to partner with us or commission a project?<br />Fill out our interest form:</h3>
-                <form action="" method="post" id="businessInterestForm" class="">
+                <form action="" method="post" id="businessInterestForm" class="ms-md-5 me-md-5">
+
+                    <label for="organization" class="form-text">Company:</label>
+                    <input type="text" class="form-control" name="organization" id="organization-name"
+                        placeholder="Company name" aria-placeholder="Company name" required
+                        aria-required="true">
 
                     <label for="name" class="form-text">Name:</label>
-                    <input type="text" class="form-control" name="name" id="student-name"
-                        placeholder="Organization name" aria-placeholder="Company/Organization name" required
+                    <input type="text" class="form-control" name="name" id="contact-name"
+                        placeholder="Your first and last name" aria-placeholder="Your first and last name" required
                         aria-required="true">
 
                     <label for="email" class="form-text">Email:</label>

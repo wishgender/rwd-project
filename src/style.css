@@ -109,6 +109,8 @@ img {
     max-width: 100%;
 }
 
+/* Header styles */
+
 nav {
     background-color: var(--bs-tertiary-bg);
     border-bottom: 1px solid var(--gaffer-green-shade-3);
@@ -133,7 +135,7 @@ nav a.nav-link:hover {
     letter-spacing: 1px;
 }
 
-a.hilltop-btn {
+a.hilltop-btn, a.hilltop-btn:visited {
     display: inline-block;
     letter-spacing: 1px;
     text-transform: uppercase;
@@ -180,14 +182,12 @@ button.btn.btn-primary:active {
 a.hilltop-btn:hover {
     transition: background-color linear 0.3s;
     transition: color linear 0.3s;
-    color: var(--bs-secondary);
-    background-color: var(--gaffer-green-tint-0);
-    outline: 1px solid var(--bs-secondary);
+    color: var(--mountain-purple-hex);
+    background-color: var(--mountain-purple-tint-0);
+    outline: 1px solid var(--mountain-purple-hex);
 }
 
 /* Homepage content */
-
-#carouselAutoplay div.carousel-item {}
 
 #carouselAutoplay img {
     object-fit: cover;
@@ -218,8 +218,6 @@ h5 {
     color: var(--mountain-purple-tint-8);
 }
 
-section#whatWeDo a.hilltop-btn {}
-
 h3.card-title {
     font-size: 16pt;
     padding-top: 5px;
@@ -239,6 +237,14 @@ div.card {
 div.card-body p {
     color: var(--mountain-purple-tint-9);
     font-size: 11pt;
+}
+
+main a {
+    color: #272e73;
+}
+
+main a:visited {
+    color: #361162;
 }
 
 /* About page content */
@@ -322,19 +328,36 @@ section#opportunities img {
     border-radius: 15px;
     margin-bottom: 15px;
 }
-/* div.studentOpps {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-} */
+
+/* Portfolio page content */
+section#promos {
+    display:grid;
+    grid-template-columns: auto;
+    row-gap: 10px;
+}
+
+div.promoItem img {
+    max-width: 100%;
+}
+
+section#socialVids {
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+    margin-bottom: 20px;
+}
+
+div.promoWrapper img {
+    border-radius: 15px;
+}
 
 /* Contact page content */
 
-section#forStudents {
+/* section#forStudents {
     padding-bottom: 1.0rem;
     border-bottom: 1px solid var(--mountain-purple-hex);
     margin-bottom: 1.0rem;
-}
+} */
 
 form {
     background-color: var(--mountain-purple-tint-1);
@@ -420,6 +443,16 @@ footer a:hover {
     #carouselAutoplay img {
         max-height: 300px;
     }
+
+    section#promos {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 20px;
+    }
+
+    
+    section#socialVids {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
 }
 
 @media screen and (min-width: 768px) {
@@ -462,6 +495,11 @@ footer a:hover {
 
     section#opportunities img {
         max-width: 75%;
+    }
+
+    p.description {
+        margin-left: 5%;
+        margin-right: 5%;
     }
 
     footer img {
@@ -535,6 +573,10 @@ footer a:hover {
 
     section#opportunities img {
         max-width: 100%;
+    }
+
+    section#promos {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
     }
 
     main {
