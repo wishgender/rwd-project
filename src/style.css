@@ -105,6 +105,10 @@ h5 {
     letter-spacing: 1px;
 }
 
+img {
+    max-width: 100%;
+}
+
 nav {
     background-color: var(--bs-tertiary-bg);
     border-bottom: 1px solid var(--gaffer-green-shade-3);
@@ -308,6 +312,22 @@ span.showName {
     color: var(--mountain-purple-tint-9);
 }
 
+/* Broadcast page content */
+
+section#opportunities {
+    margin-bottom: 20px;
+}
+
+section#opportunities img {
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+/* div.studentOpps {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+} */
+
 /* Contact page content */
 
 section#forStudents {
@@ -377,7 +397,7 @@ footer h5 {
 
 footer img {
     object-fit: contain;
-    height: 50%;
+    max-height: 100px;
 }
 
 footer a {
@@ -398,17 +418,13 @@ footer a:hover {
 
 @media screen and (min-width: 576px) {
     #carouselAutoplay img {
-        height: 300px;
+        max-height: 300px;
     }
 }
 
 @media screen and (min-width: 768px) {
     #carouselAutoplay img {
         height: 400px;
-    }
-
-    main {
-        margin: auto;
     }
 
     form {
@@ -430,6 +446,22 @@ footer a:hover {
 
     .directorCategory h5 {
         width: min-content;
+    }
+
+    div#whatWeDo {
+        display: flex;
+        gap: 10px;
+        justify-content: space-evenly;
+        padding: 15px;
+    }
+
+    section#info, section#opportunities {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+
+    section#opportunities img {
+        max-width: 75%;
     }
 
     footer img {
@@ -476,9 +508,38 @@ footer a:hover {
         height: 400px;
     }
 
+    div#paidPositions {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        column-gap: 15px;
+    }
+
+    div#unpaidPositions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 15px;
+        align-items: stretch;
+    }
+
+    div#unpaidPositions div.positionDiv {
+        width: 30%;
+    }
+
+
+    section#info, section#opportunities {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section#opportunities img {
+        max-width: 100%;
+    }
+
     main {
-        /* margin-left: 15%; */
-        /* margin-right: 15%; */
+        margin:auto;
+        margin-top: 20px;
     }
 
 }
